@@ -56,8 +56,8 @@ PHP and MySQL-based e-commerce application.
 ### 🛡️ Network Security Labs
 Documented practical exercises in network analysis and security.
 
-- Network traffic inspection and protocol analysis
-- Security tool usage and lab findings
+- Network traffic inspection and protocol analysis.
+- Security tool usage and lab findings.
 
 <!-- Add your repository link after uploading the lab reports -->
 
