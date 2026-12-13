@@ -44,30 +44,35 @@
 
 ## 🚀 Featured Projects
 
+### 🎯 TryHackMe Room: File Upload Vulnerability
+A TryHackMe room I designed and published to teach insecure file upload.
+
+- Built a deliberately vulnerable PHP site and hosted it online
+- Learners upload a PHP web shell, gain remote code execution and capture the flag
+- Covers MIME and extension bypass, server-side validation flaws and web shells
+- 🔗 [Play the room](https://tryhackme.com/jr/fileuploading5V) · [Source code](https://github.com/DimuthuWork/File_uploading1)
+
 ### 🛒 SkyShop Hub
 PHP and MySQL-based e-commerce application.
 
 - Product browsing, shopping cart and user authentication
 - Admin management features
 - Technologies: PHP, MySQL, HTML, CSS, JavaScript
-
-<!-- Add your repository link after publishing the project -->
+- 🔗 [Repository](https://github.com/DimuthuWork/Online-Shopping-Mall-SkyShop-Hub-)
 
 ### 🛡️ Network Security Labs
 Documented practical exercises in network analysis and security.
 
 - Network traffic inspection and protocol analysis.
 - Security tool usage and lab findings.
-
-<!-- Add your repository link after uploading the lab reports -->
+- 🔗 [Lab report](https://dimuthu.online/project?id=linux-network-security)
 
 ### 🚁 MAVLink Traffic Analysis
 Research project focused on analysing UAV/MAVLink traffic.
 
 - PCAP-to-CSV data processing
 - Exploring traffic features for attack classification
-
-<!-- Describe implementation status accurately and add the repository link -->
+- 🚧 Research in progress
 
 ## 📚 Currently Learning
 
@@ -80,8 +85,9 @@ Research project focused on analysing UAV/MAVLink traffic.
 
 ## 🤝 Connect With Me
 
-- LinkedIn: Add your LinkedIn profile URL here
-- Email: dimuthuekanayaka1120@gmail.com
+- 🌐 Portfolio: [dimuthu.online](https://dimuthu.online)
+- 💼 LinkedIn: [Dimuthu Ekanayaka](https://www.linkedin.com/in/dimuthu-ekanayaka-bb3958334)
+- 📧 Email: [dimuthuekanayaka1120@gmail.com](mailto:dimuthuekanayaka1120@gmail.com)
 
 ---
 
